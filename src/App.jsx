@@ -1,8 +1,8 @@
-import QuoteBox from "./Components/QuoteBox";
+import Previewer from "./Components/Previewer";
 
 function App() {
   return (
-   <QuoteBox/>
+   <Previewer/>
   );
 }
 
